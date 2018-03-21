@@ -1,6 +1,6 @@
 ## API for an image
 
-https://en.wikipedia.org/w/api.php?action=query&titles=Aristotle&prop=pageimages&format=json&pithumbsize=50&origin=*
+https://en.wikipedia.org/w/api.php?action=query&origin=*&titles=Aristotle&prop=pageimages&format=json&pithumbsize=50
 
 - param `titles`: title of a wiki page
 - param `pithumbsize`: image size
