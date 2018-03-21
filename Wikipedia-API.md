@@ -21,3 +21,5 @@ https://en.wikipedia.org/w/api.php?action=query&titles=Albert%20Einstein&prop=ex
 ## Pipes
 
 With one API request we can get information from multiple wiki pages (up to 50). We just need to connect params with pipes `|`, for example: `titles=Socrates|Aristotle|Plato`
+
+https://en.wikipedia.org/w/api.php?action=query&titles=Socrates|Aristotle|Plato&prop=extracts&format=json&exintro
