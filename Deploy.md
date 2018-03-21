@@ -1,3 +1,5 @@
+Run command:
+
 ```
 npm run deploy
 ```
